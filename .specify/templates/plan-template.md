@@ -31,7 +31,23 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+Verify compliance with `.specify/memory/constitution.md`:
+
+- [ ] **Simplicity First**: Solution is simplest viable; no premature complexity
+- [ ] **Separation of Concerns**: Data models, business logic, interface layers are distinct
+- [ ] **Deterministic Behavior**: No global mutable state; explicit state management
+- [ ] **Testability**: Code designed for unit and integration testing
+- [ ] **Forward Compatibility**: Phase I design supports Phase II-V evolution
+- [ ] **Clean Code**: Explicit naming, single-purpose functions, documented
+- [ ] **No Premature Optimization**: No unneeded abstractions or optimizations
+
+**Phase I Specific Constraints**:
+- [ ] In-memory storage only (no files, no databases)
+- [ ] Python standard library only (unless explicitly approved)
+- [ ] Console interface only
+- [ ] No frameworks or external APIs
+
+**Violations**: Document any constitutional violations in Complexity Tracking section with justification
 
 ## Project Structure
 
